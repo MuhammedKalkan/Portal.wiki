@@ -1,0 +1,5 @@
+- Create an account with your mail adress
+- Upload your data and select underlying layer
+- Get credit to download or more storage
+- Open an issue here for questions and bug reports
+- Email to kalkanikbal@gmail.com.for account related questions
